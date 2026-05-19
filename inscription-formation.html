@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire d'inscription</title>
+</head>
+<body>
+  <!--Première partie.Champs des informations indispensable de l'utilisateur-->
+  <h1>Formulaire d'inscription</h1>
+    <form action="" method="post">
+      <fieldset>          
+        <legend>1-Informations Personnelles</legend>
+         <label for="Civilité">Civilité : <span style="color: crimson;">*</span></label> <br>
+          <select name="Civilité" id="Civilité" required>
+           <option value="H">Homme</option>
+           <option value="Mme">Femme</option>
+          <option value="Autres">Autres</option>
+          </select>
+                     
+          <p>
+          <label for="nom"> Nom : <span style="color: crimson;">*</span></label><br>
+             <input type="text" id="nom" name="nom" minlength="2" maxlength="10" placeholder="Entrez votre nom" required><br>
+          </p>   
+            <p>
+             <label for="prenom">Prénom : <span style="color: crimson;">*</span> </label><br>
+              <input type="text" id="prenom" name="prenom" minlength="2" maxlength="20" placeholder="Entrez votre prenom" required><br>
+            </p>            
+             <p>  
+              <label for="date"> Date de naissance : <span style="color: crimson;">*</span> </label><br>
+               <input type="date" id="date" name="date" min="2008-01-01" max="2025-12-31" required>
+            </p>
+      </fieldset>
+     </form>
+
+     <!--Deuxième partie.Recupération des coordonnées de l'utilisateur-->
+   <form action="" method="post">
+    <fieldset>
+        <legend>2-Coordonnées</legend>
+      <p>
+        <label for="Email"> Email : <span style="color: crimson;">*</span> </label><br>
+        <input type="email" id="Email" name="email" placeholder="Entrez votre email" required><br>
+      </p>
+      <p>     
+        <label for="tel">Téléphone: <span style="color: crimson;">*</span> </label><br>
+        <input type="tel" id="tel" name="tel" value="+509" pattern="\+509[0-9]{8}" placeholder="Entrez votre numéro" required > <br>
+      </p> 
+       <p>
+        <label for="ville">Ville : <span style="color: crimson;">*</span> </label><br>
+        <input type="text" id="ville" name="ville" placeholder="Entrez le nom" required><br>
+      </p>   
+      <p> 
+        <label for="pays"> Pays : <span style="color: crimson;">*</span> </label><br>
+          <select name="Pays" id="pays" required>Pays :
+             <option value="Haïti" selected="Haïti" >Haïti</option>
+             <option value="USA">USA</option>
+             <option value="France">France</option>
+             <option value="Pays-bas">Pays-bas</option>
+             <option value="Japon">Japon</option>
+             <option value="Nigeria">Nigeria</option>
+             <option value="Danemark">Danemark</option>
+             <option value="La Russie">La Russie</option>
+             <option value="Émirats Arabes Unis">Émirats Arabes Unis</option>
+             <option value="Brésil">Brésil</option>
+         </select> 
+      </p>
+  </form>
+
+  <!--Informations suplémentaire sur le niveau d'expérience de l'utilisateur-->
+   <form action="" method="post">
+      <fieldset>
+         <legend>3-Formation</legend>
+    <p>
+            <label for="options">Formation choisie : <span style="color: crimson;">*</span> </label><br>
+              <select name="options" id="options" required>Formation :
+                <option value="HTML/CSS">HTML/CSS</option>
+                <option value="JavaScript">JavaScript</option>
+                <option value="React">React</option>
+                <option value="Pack Complet">Pack Complet</option>
+              </select>
+    </p>
+      <p>
+        <label for="niveau">Niveau actuel : <span style="color: crimson;">*</span> </label><br>
+        <input type="radio" id="niveau" name="niveau" value="Débutant" required>Débutant
+        <input type="radio" id="niveau" name="niveau" value="Intermédiaire" required>Intermédiaire
+        <input type="radio" id="niveau" name="niveau" value="Avancé" required>Avancé
+      </p>
+           <p>
+              <label for="date">Date de début souhaitée :</label><br>
+              <input type="date" id="date" name="date" min="2026-05-19">
+           </p>
+            <p>
+              <label for="text">Motivation :</label><br>
+              <textarea name="text" id="text" rows="10" maxlength="500" style="width: 600px;"></textarea>
+            </p>
+          </fieldset>
+ </form>
+
+ <!--Disponibilités de l'utilisateur,et autre champs suplémentaire-->
+ <form action="" method="post">
+   <fieldset>
+    <legend>4-Options</legend>
+    <p>
+      <label for="mod">Modalité : <span style="color: crimson;">*</span> </label><br>
+      <input type="radio" id="mod" name="mod" value="Présentiel" required>Présentiel
+      <input type="radio" id="mod" name="mod" value="En ligne" required>En ligne
+      <input type="radio" id="mod" name="mod" value="Hybride" required>Hybride
+    </p>
+    <p>
+      <label for="heure">Horaires préférés :</label><br>
+      <input type="checkbox" id="heure" name="heure" value="Matin">Matin
+      <input type="checkbox" id="heure" name="heure" value="Après-midi">Après-midi
+      <input type="checkbox" id="heure" name="heure" value="Soir">Soir
+    </p>
+    <p>
+      <label for="news">Je souhaite recevoir un newsletter</label>
+      <input type="checkbox" id="news" name="news">
+    </p>
+   </fieldset>
+ </form> 
+
+ <!--Champ final,celui de validation des infos par l'utilisateur-->
+ <form action="" method="post">
+  <fieldset>
+    <legend>5-Validation :</legend>
+    <p>
+    <label for="validation">J'accepte les conditions générales <span style="color: crimson;">*</span></label>
+    <input type="checkbox" id="validation" name="validation" required>
+    </p>
+  </fieldset>
+ </form>
+ <p>
+  <button type="submit">Valider mon inscription</button>
+  <a href="index.html">
+    <button type="button">Effacer</button>
+  </a>
+ </p>
+</body>
+</html>
